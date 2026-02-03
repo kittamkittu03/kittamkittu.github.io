@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Brand Name</title>
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<h1>Kittamkittu</h1>
+
+<p>
+We are currently making some
+very important.
+</p>
+
+</body>
+</html>
